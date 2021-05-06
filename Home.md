@@ -1,1 +1,1 @@
-Welcome to the motting wiki!
+開発に必要な情報を集めたページ。
